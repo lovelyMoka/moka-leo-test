@@ -4,63 +4,21 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <title>モカとLeoの学びの冒険</title>
-    <link rel="stylesheet" href="style.css" />
+    <title>モカとLeoの学びの冒険 ～ 知識の宝物を探す旅 ～</title>
+    <link rel="stylesheet" href="style.css?v=03d" />
+    <link rel="preload" as="image" href="art/friends.png" />
   </head>
   <body>
     <header>
-      <b>モカとLeoの学びの冒険<small> ～ 知識の宝物を探す旅 ～</small></b
-      ><span id="stars"></span><button id="home">地図</button>
+      <button id="back">✧ 世界地図</button
+      ><strong
+        >モカとLeoの学びの冒険 <small>～ 知識の宝物を探す旅 ～</small></strong
+      ><span id="stars"></span>
     </header>
-    <main>
-      <div id="warning" role="alert"></div>
-      <div id="notice" role="status">読み込み中…</div>
-      <section id="map">
-        <div class="tools">
-          <button id="daily" class="primary">今日の冒険</button
-          ><button id="due"></button><button id="stats">学習の記録</button
-          ><button id="list">場所一覧</button>
-        </div>
-        <div class="scroll">
-          <div id="land">
-            <img src="art/map.png" alt="モカとLeoの冒険の地図" />
-            <div id="areas"></div>
-          </div>
-        </div>
-        <p class="caption">
-          建物や名前をタップしよう。金色に光る場所がおすすめだよ。<span>
-            地図は左右に動かせるよ。</span
-          >
-        </p>
-        <details>
-          <summary>教科と教材</summary>
-          英語 ・ 中学１〜２年<br />NEW HORIZON English Course
-          2（東京書籍・令和7年度版）<br />単元の文法に合わせたオリジナル問題です。単語・熟語は一般の基礎練習です。<br />国語・数学・理科・社会は準備中です。
-        </details>
-      </section>
-      <section id="play" class="panel hidden">
-        <small id="area"></small
-        ><progress id="progress" value="0" max="1"></progress>
-        <p id="instruction"></p>
-        <div id="question" class="question"></div>
-        <div id="choices" class="choices"></div>
-        <form id="form" class="hidden">
-          <input
-            id="answer"
-            autocomplete="off"
-            autocapitalize="none"
-            spellcheck="false"
-            aria-label="答え"
-          /><button class="primary" type="submit">答え合わせ</button>
-        </form>
-        <div id="petfeedback" class="feedbackpet" aria-hidden="true"></div>
-        <div id="feedback" role="status" style="margin: 18px 0"></div>
-        <button id="next" class="primary hidden">次へ</button>
-      </section>
-      <section id="report" class="panel hidden"></section>
-    </main>
-    <footer>V0.3c ・ 学習記録はこのブラウザに保存されます</footer>
+    <div id="warning" role="alert"></div>
+    <main id="root">冒険の準備中…</main>
+    <footer>V0.3d　・　<span id="env"></span>このブラウザに保存</footer>
     <script src="data/english.js"></script>
-    <script src="app.js"></script>
+    <script src="app.js?v=03d"></script>
   </body>
 </html>
